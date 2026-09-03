@@ -277,6 +277,7 @@ main {
   gap: 1.5rem;
   position: relative;
   z-index: 1;
+  will-change: transform, opacity;
 }
 
 .hero-role {
@@ -342,6 +343,7 @@ main {
 .about {
   position: relative;
   background: linear-gradient(to bottom, transparent, rgba(255, 107, 26, 0.03) 40%, transparent);
+  will-change: transform, opacity;
 }
 
 .about-grid {
@@ -371,6 +373,11 @@ main {
   color: var(--text-dim);
   font-size: 1.02rem;
   line-height: 1.75;
+}
+
+.about-main,
+.about-side {
+  will-change: transform, opacity;
 }
 
 .about-side {

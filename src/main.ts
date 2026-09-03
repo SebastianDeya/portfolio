@@ -2,6 +2,7 @@ import "./style.css";
 import { about, specialties, projects } from "./content";
 import { initOrb } from "./orb";
 import { initScrollCompanion } from "./scroll-companion";
+import { initHeroPullback } from "./hero-pullback";
 
 function renderAbout() {
   document.getElementById("about-lead")!.textContent = about.lead;
@@ -84,6 +85,7 @@ function bootstrap() {
   const canvas = document.getElementById("orb-canvas") as HTMLCanvasElement;
   const orb = initOrb(canvas);
   initScrollCompanion(orbRoot, orb);
+  initHeroPullback();
 }
 
 bootstrap();
