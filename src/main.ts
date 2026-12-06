@@ -1,5 +1,6 @@
 import "./style.css";
-import { about, specialties, projects } from "./content";
+import { about, specialties } from "./content";
+import { projects, renderProjectCard } from "./project-render";
 import { initOrb } from "./orb";
 import { initScrollCompanion } from "./scroll-companion";
 import { initHeroPullback } from "./hero-pullback";
@@ -29,20 +30,7 @@ function renderSpecialties() {
 }
 
 function renderProjects() {
-  const list = document.getElementById("project-list")!;
-  list.innerHTML = projects
-    .map(
-      (project, i) => `
-      <li class="project-item${project.featured ? " project-item--featured" : ""}">
-        <span class="project-index">${String(i + 1).padStart(2, "0")}</span>
-        <div class="project-body">
-          <h3 class="project-title">${project.title}</h3>
-          <p class="project-desc">${project.description}</p>
-          <span class="project-tag">${project.tag}</span>
-        </div>
-      </li>`
-    )
-    .join("");
+  document.getElementById("project-list")!.innerHTML = projects.map(renderProjectCard).join("");
 }
 
 function initRevealOnScroll() {

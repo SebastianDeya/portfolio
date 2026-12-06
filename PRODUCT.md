@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-Vite + TypeScript (vanilla, no framework), Three.js for the 3D orb, GSAP + ScrollTrigger for scroll orchestration. Static site, no backend/CMS. Decided in conversation: chosen over React/Next because the site is a single scrolling page with no client-side state complexity.
+Vite + TypeScript (vanilla, no framework), Three.js for the 3D orb, GSAP + ScrollTrigger for scroll orchestration. Static site, no backend/CMS. Project detail pages (/proyectos/<slug>/) are pre-rendered at build time by a small Vite plugin in vite.config.ts from src/data/projects.ts. Decided in conversation: chosen over React/Next because the site is a single scrolling page with no client-side state complexity.
 
 ## Users
 
@@ -24,15 +24,15 @@ Not an agency or company site — strictly personal. Differentiates on demonstra
 
 ## Operating Context
 
-One-page scrolling site: Hero, Sobre mí, Especialidades, Proyectos, Contacto. No forms beyond a contact link/email. No blog, no CMS.
+Scrolling home: Hero, Sobre mí, Especialidades, Proyectos, Contacto. Plus one static detail page per project (problema, qué construí, rol, stack, demo o capturas, CTA de contacto). Sent in job applications, so many visits come from mobile. No forms beyond a contact link/email. No blog, no CMS.
 
 ## Capabilities and Constraints
 
-- No employer, agency, or client names may appear anywhere in copy.
-- No named software/CRM/vendor brands anywhere in copy — describe by category only.
+- No employer or client names in copy. Exception approved by the user (2026-12-06): the product name "Escala".
+- Since 2026-12-06 the user wants named stack and integrations (Next.js, Supabase, Claude, GoHighLevel, Kommo, HubSpot, etc.) in project tags and descriptions. Specialties and About copy still describe by category.
 - Education is "Licenciatura en Sistemas" (not "Ingeniería") — must be exact.
 - Full-time dedication to AI agent development/automation in parallel with studies.
-- Six project case studies described by industry/problem, never by client name.
+- Project case studies live in src/data/projects.ts (single source; edit there, not in components), described by industry/problem, never by client name. No invented metrics, testimonials or results.
 
 ## Brand Commitments
 
@@ -40,7 +40,7 @@ None pre-existing — this is a from-scratch personal brand. No existing logo, p
 
 ## Evidence on Hand
 
-No real screenshots, metrics, or testimonials provided. Project descriptions are real (user-provided, by rubro/problema) but have no accompanying visual assets — synthetic/illustrative visuals must be clearly generic (abstract, not fake dashboards) rather than fabricated screenshots or invented numbers.
+Real screenshots (WebP 900/1600 in public/proyectos/<slug>/) exist for Escala, Beacon AI CRM (demo data) and Cabañas. The agents project uses HTML chat mockups requested by the user (2026-12-06), always labeled "Simulación" with a caption saying they are not real client conversations — never present simulated material as real. No metrics or testimonials. Open Graph cards (public/og/) are generic branded cards, not product screenshots.
 
 ## Product Principles
 
