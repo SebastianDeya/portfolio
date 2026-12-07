@@ -3,7 +3,7 @@ export const about = {
   body: [
     "Empecé por curiosidad, automatizando tareas repetitivas de mi propia rutina, y terminó siendo a lo que le dedico la mayor parte del tiempo. Hoy combino eso con la carrera: curso la Licenciatura en Sistemas mientras trabajo full-time diseñando agentes de IA y automatización para negocios reales.",
   ],
-  quote: "Me importa más que un agente siga funcionando a las tres de la mañana sin que nadie lo esté mirando, que que se vea bien en una demo.",
+  quote: "Si un sistema necesita que yo lo esté mirando para funcionar, todavía no está terminado.",
   chips: ["Full-time en IA", "Lic. en Sistemas (en curso)", "Despliegue en contenedores propios"],
 };
 
